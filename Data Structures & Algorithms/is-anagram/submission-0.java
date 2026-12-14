@@ -1,0 +1,21 @@
+class Solution {
+    public boolean isAnagram(String s, String t) {
+        // listen
+        // eleven
+        if (s.length() != t.length()) {
+            return false;
+        }
+        char[] sortedS = s.toCharArray();
+        Arrays.sort(sortedS);
+        char[] sortedT = t.toCharArray();
+        Arrays.sort(sortedT);
+
+        for (int i = 0; i < s.length(); i++) {
+            if (sortedS[i] != sortedT[i]) {
+                return false;
+            }
+        }
+
+        return true;
+    }
+}
